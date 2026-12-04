@@ -1,5 +1,5 @@
 class DropSystem:
-    def __init__(self, drop_chance=0.60):  # Default drop chance is 60%
+    def __init__(self, drop_chance=0):  # Default drop chance is 60%
         self.drop_chance = drop_chance
 
     def attempt_drop(self, item=None, chance=None):
