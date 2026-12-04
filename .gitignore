@@ -1,0 +1,12 @@
+credentials.txt
+inventory.inventory
+run.spec
+/replay_frames/
+/dist/
+/build/*.pyc
+/build/TextGameEngineSDK/*.pyc
+/build/TextGameEngineSDK/map/*.pyc
+/.vscode/
+/__pycache__/
+/TextGameEngineSDK/SourceAudio/build
+/TextGameEngineSDK/engine/__pycache__/
